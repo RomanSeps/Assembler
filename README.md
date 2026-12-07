@@ -1,3 +1,6 @@
 # Assembler
 Sadly... This isn't a joke...
 I hate my life...
+
+Nulování CF - add A, #0h
+ZF - je jedna když matematická operace -> acc = 0
